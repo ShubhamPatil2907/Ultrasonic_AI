@@ -1,0 +1,55 @@
+dataset_root: /home/shubham/uss_od/data
+
+recordings:
+  front:
+    wall:
+      perpendicular:
+        - path: approaching_wall/DT_CVADAS_VIN103_FPA_ForcedNoise_55cmWall_4kph_T011_4(in).csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+    curb:
+      perpendicular:
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case1_1_ConcreteCurb10cm_2kph_T001.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case2_1_ConcreteCurb17cm45deg_2kph_T006.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'} 
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case1_3_RubberTallCurb_2kph_T014.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case1_3_RubberTallCurb_4kph_T015.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case2_1_ConcreteCurb13cm_45deg_2kph_T001.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case2_1_ConcreteCurb15cm_45deg_4kph_T002.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case2_1_ConcreteCurb17cm45deg_4kph_T007.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case2_3_RubberTallCurb_45deg_2kph_T022.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case2_4_RoundedRubberCurb45deg_2kph_T018.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+    pole:
+      perpendicular:
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case3_Pole_2kph_T026.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case4_Pole_Corner_2kph_T030.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case3_Pole_4kph_T027.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case5_Pole_15cmOffset_2kph_T034.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case5_Pole_30cmOffset_2kph_T038.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case5_Pole_30cmOffset_6kph_T040.csv
+          sensor_id_map: { 516:  'FIR', 264:  'FIL', 1122: 'FOR', 2193: 'FOL'}
+    pylon:
+      perpendicular:
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case3_Pylon_2kph_T026.csv
+        - path: DT_USS_DNN_Datasets/B6_datasets_front_normal/front_normal_csvs_with_temp/VIN103_F_Case4_Pylon_Corner_2kph_T030.csv
+  rear:
+    curb:
+      perpendicular:
+        - path: DT_USS_DNN_Datasets/A3_datasets_rear_normal/Build_Prio_A3_DataCollection_10msFix_041725/VIN103_R_15cm_SquareConcreteCurb_2kph_T019.csv
+          sensor_id_map: { 516: 'RIL', 264: 'RIR', 1122: 'ROL', 2193: 'ROR'}
+        - path: DT_USS_DNN_Datasets/A3_datasets_rear_normal/Build_Prio_A3_DataCollection_10msFix_041725/VIN103_R_16cm_LShape_ConcreteCurb_2kph_T013.csv
+        - path: DT_USS_DNN_Datasets/A3_datasets_rear_normal/Build_Prio_A3_DataCollection_10msFix_041725/VIN103_R_19cm_ConcreteCurb_2kph_T016.csv
+        - path: DT_USS_DNN_Datasets/A3_datasets_rear_normal/Build_Prio_A3_DataCollection_10msFix_041725/VIN103_R_Case1_3_RubberTallCurb_2kph_T007.csv
+        - path: DT_USS_DNN_Datasets/A3_datasets_rear_normal/Build_Prio_A3_DataCollection_10msFix_041725/VIN103_R_ConcreteCurbwithGrassBehind_2kph_T022.csv

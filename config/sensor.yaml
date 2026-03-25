@@ -1,0 +1,39 @@
+echo_indices: [1, 2, 3]
+
+# curb
+tungsten: 
+  front:
+    FOL:
+      pos: [4554.2,  702.1, 450.6] # mm
+      alpha: 27.95
+      beta: 2.65
+    FIL:
+      pos: [4620.2,  360.1, 600.1] # mm
+      alpha: 1.5
+      beta: 2.6
+    FIR:
+      pos: [4620.2, -360.1, 600.1] # mm
+      alpha: -1.5
+      beta: 2.6
+    FOR:
+      pos: [4554.2, -702.1, 450.6] # mm
+      alpha: -27.95
+      beta: 2.65
+
+  rear:
+    ROL:
+      pos: [-1167.1,  814, 586.5] # mm
+      alpha: 10
+      beta: 3.92
+    RIL:
+      pos: [-1217.9,  329.2, 660.1] # mm
+      alpha: 0
+      beta: 3.95
+    RIR:
+      pos: [-1217.9, -329.2, 660.1] # mm
+      alpha: 0
+      beta: 3.95
+    ROR:
+      pos: [-1167.1, -814, 586.5] # mm
+      alpha: 10
+      beta: 3.92
